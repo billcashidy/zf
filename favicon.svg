@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZeonicForce crest">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#1d78c9"/></linearGradient></defs>
+  <path d="M32 3 56 12v18c0 15-10 26-24 31C18 56 8 45 8 30V12z" fill="#0c1322" stroke="url(#g)" stroke-width="3"/>
+  <path d="M36 12 20 35h10l-4 17 18-25H33z" fill="url(#g)"/>
+</svg>
